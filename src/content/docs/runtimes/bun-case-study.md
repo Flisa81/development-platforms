@@ -137,3 +137,15 @@ As the platform continues to mature, Bun is likely to become an important option
 - [Bun GitHub Repository](https://github.com/oven-sh/bun)
 - [Node.js](https://nodejs.org)
 - [Deno](https://docs.deno.com)
+
+  ## Written Reflection
+
+Working on this case study helped me improve both my research skills and my understanding of modern development platforms. Before starting this assignment, I found backend development more difficult to understand than I had expected. Reading about Bun helped me understand how JavaScript runtimes work, how backend tools fit into the development process, and why developers are interested in newer technologies that improve performance and simplify workflows.
+
+One reason I chose Bun was simply because I liked the name. It stood out to me and made it easier to remember compared with some of the other approved products. As I researched it, I realised that Bun is much more than just a memorable name. Learning about its built-in package manager, bundler, test runner, and TypeScript support gave me a better understanding of how modern development platforms can combine multiple tools into a single solution.
+
+One of the biggest challenges during this project was deciding which sources to trust. I used Wikipedia to help understand Bun's history and verify important dates, but I relied mainly on the official Bun documentation, the Bun GitHub repository, and other official documentation for the technical information used in this case study. This helped me understand the importance of checking information across multiple reliable sources.
+
+I also found the Markdown formatting and GitHub contribution workflow challenging because these are still areas where I have limited experience. Markdown is one of my weaker skills, so I used ChatGPT to help me understand the required structure and formatting. I also used it to guide me through creating a fork, creating a new branch, committing my changes, and opening a Pull Request correctly. Working through each step helped me understand the process rather than simply completing the assignment.
+
+Overall, this project gave me a better understanding of Bun and how modern JavaScript runtimes fit into backend development. Although backend development is still an area I find challenging, researching Bun helped me understand concepts that were unfamiliar to me before. I also gained practical experience using Markdown, GitHub branches, commits, and pull requests, which made me more comfortable with the GitHub workflow.
